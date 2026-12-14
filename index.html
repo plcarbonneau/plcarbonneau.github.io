@@ -13,7 +13,7 @@
 </head>
 <body>
 
-  <!-- TOP UTILITY BAR -->
+  <!-- STICKY BROADSHEET HEADER -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
@@ -22,8 +22,8 @@
       </a>
       <nav class="main-nav" aria-label="Primary navigation">
         <a href="#investigations">Investigations</a>
-        <a href="#projects">Data &amp; Video</a>
-        <a href="#clips">Clips</a>
+        <a href="#interactive">Data &amp; Visuals</a>
+        <a href="#archive">Full Archive</a>
         <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
         <a href="assets/Parker_Carbonneau_Resume_2027.pdf" class="nav-cta" target="_blank" rel="noopener">Resume PDF &nearr;</a>
@@ -33,7 +33,7 @@
 
   <main id="top">
 
-    <!-- HERO / BROADSHEET MASTHEAD -->
+    <!-- EDITORIAL HERO WITH PORTRAIT -->
     <section class="hero">
       <div class="container">
         <div class="dateline">
@@ -44,280 +44,357 @@
           <span>OPEN TO 2027 REPORTING ROLES &amp; FELLOWSHIPS</span>
         </div>
 
-        <h1 class="hero-title">
-          Finding accountability stories in public records, financial audits, and municipal data.
-        </h1>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              Finding accountability stories in public records, financial audits, and municipal data.
+            </h1>
+            <p class="hero-deck">
+              I&rsquo;m an investigative and data-driven journalist who digs into primary documents to tell human-centered stories. I serve as <strong>Editor-in-Chief of <em>The Augustana Mirror</em></strong> and spent Summer 2026 as a <strong>Data Journalism Intern at the <em>St. Louis Post-Dispatch</em></strong>.
+            </p>
+            <div class="hero-actions">
+              <a href="#investigations" class="btn btn-primary">Read Investigations &darr;</a>
+              <a href="assets/Parker_Carbonneau_Resume_2027.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Resume PDF &nearr;</a>
+              <a href="#interactive" class="btn btn-ghost">Live Charts &amp; Tools &rarr;</a>
+            </div>
+          </div>
 
-        <p class="hero-deck">
-          I&rsquo;m an investigative and data-driven journalist who believes the strongest reporting lives at the intersection of primary documents and human impact. I serve as <strong>Editor-in-Chief of <em>The Augustana Mirror</em></strong> and spent Summer 2026 as a <strong>Data Journalism Intern at the <em>St. Louis Post-Dispatch</em></strong>.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#investigations" class="btn btn-primary">Read Selected Investigations</a>
-          <a href="assets/Parker_Carbonneau_Resume_2027.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Download Resume (PDF) &nearr;</a>
-          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          <figure class="hero-portrait-card">
+            <div class="portrait-frame">
+              <img src="assets/images/parker-headshot.jpg" alt="Parker Carbonneau, investigative and data journalist" />
+            </div>
+            <figcaption class="portrait-caption">
+              <strong>Parker Carbonneau</strong>
+              <span>Data Journalism &middot; Data Science &middot; CS &amp; Software Eng.</span>
+            </figcaption>
+          </figure>
         </div>
 
         <div class="double-rule" aria-hidden="true"></div>
 
-        <!-- PROOF STRIP -->
-        <div class="proof-strip">
-          <div class="proof-item">
-            <div class="proof-value">St. Louis Post-Dispatch</div>
-            <div class="proof-label">Summer 2026 Data Journalism Intern</div>
+        <!-- EDITORIAL PULL-FIGURES -->
+        <div class="figures-strip">
+          <div class="figure-item">
+            <div class="figure-num">80+</div>
+            <div class="figure-label">St. Louis agencies cleaned for 2026 <em>Public Pay</em></div>
           </div>
-          <div class="proof-item">
-            <div class="proof-value">3&times; CMA Pinnacle</div>
-            <div class="proof-label">National Awards (News, Investigative, Profile)</div>
+          <div class="figure-item">
+            <div class="figure-num">$9.1M</div>
+            <div class="figure-label">FY25 university cash shortfall audited via bond filings</div>
           </div>
-          <div class="proof-item">
-            <div class="proof-value">80+ Agencies</div>
-            <div class="proof-label">Standardized for 2026 Public Pay Database</div>
+          <div class="figure-item">
+            <div class="figure-num">3&times;</div>
+            <div class="figure-label">CMA National Pinnacle individual reporting awards</div>
           </div>
-          <div class="proof-item">
-            <div class="proof-value">3.9 / 4.0 GPA</div>
-            <div class="proof-label">Data Journalism &middot; Data Science &middot; CS</div>
+          <div class="figure-item">
+            <div class="figure-num">84</div>
+            <div class="figure-label">Stories edited as Editor-in-Chief in Fall 2026</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FEATURED INVESTIGATIONS -->
+    <!-- FRONT-PAGE INVESTIGATIONS GRID -->
     <section id="investigations" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="kicker">Featured Reporting</div>
-          <h2>Flagship Investigations &amp; Accountability</h2>
+          <div class="kicker">Front Page &middot; Selected Investigations</div>
+          <h2>Flagship Reporting &amp; Visual Stories</h2>
         </div>
 
-        <!-- LEAD STORY -->
-        <article class="lead-story">
-          <div class="lead-meta">
-            <span class="badge badge-crimson">Exclusive</span>
-            <span class="pub">St. Louis Post-Dispatch</span>
-            <span class="sep">&middot;</span>
-            <span class="date">August 2026</span>
-          </div>
-          <h3>
-            <a href="https://www.stltoday.com/news/local/crime-courts/article_f0e87556-7b1c-4ad5-b7b2-13c34d9034db.html" target="_blank" rel="noopener">
-              Monthlong &lsquo;server issue&rsquo; in University City was actually cyberattack, officials now say
+        <!-- ASYMMETRIC LEAD ROW -->
+        <div class="frontpage-lead-grid">
+
+          <!-- LEFT: ST. LOUIS POST-DISPATCH CASE STUDY BLOCK -->
+          <article class="post-dispatch-lead">
+            <div class="pd-header-bar">
+              <span class="badge badge-crimson">Exclusive &middot; Pro Newsroom</span>
+              <span class="pd-pub">St. Louis Post-Dispatch &middot; Summer 2026</span>
+            </div>
+            <h3>
+              <a href="https://www.stltoday.com/news/local/crime-courts/article_f0e87556-7b1c-4ad5-b7b2-13c34d9034db.html" target="_blank" rel="noopener">
+                Monthlong &lsquo;server issue&rsquo; in University City was actually cyberattack, officials now say
+              </a>
+            </h3>
+            <p class="lead-summary">
+              What began as a routine Missouri Sunshine Law request for the <em>Post-Dispatch</em>&rsquo;s regional payroll database turned into an exclusive breaking scoop. After weeks of vague explanations about &ldquo;server issues,&rdquo; persistent follow-up pushed city officials to acknowledge for the first time that the monthlong blackout was a targeted cyberattack with &ldquo;malicious intent.&rdquo;
+            </p>
+            <div class="story-footer">
+              <a href="https://www.stltoday.com/news/local/crime-courts/article_f0e87556-7b1c-4ad5-b7b2-13c34d9034db.html" class="read-link" target="_blank" rel="noopener">Read at St. Louis Post-Dispatch &nearr;</a>
+              <span class="paywall-note">Subscriber link &middot; <a href="mailto:plcarbonneau23@ole.augie.edu?subject=PDF%20Tearsheet%20Request%20%E2%80%94%20Post-Dispatch%20Clips">Request editor PDF</a></span>
+            </div>
+
+            <div class="pd-companion-strip">
+              <a class="pd-mini" href="https://www.stltoday.com/news/local/government-politics/article_dd20a007-2461-41ae-9ee4-df4f0978a0cc.html" target="_blank" rel="noopener">
+                <span class="pd-mini-kicker">Municipal Finance &middot; Sep 2026</span>
+                <span class="pd-mini-title">University City is in budget crunch, considers cuts to pay, street repairs, tree trimming &nearr;</span>
+                <span class="pd-mini-desc">Audited hundreds of pages of budgets &amp; ACFRs with Nassim Benchaabane.</span>
+              </a>
+              <a class="pd-mini" href="https://graphics.stltoday.com/apps/payrolls/salaries_2026/" target="_blank" rel="noopener">
+                <span class="pd-mini-kicker">Flagship Database &middot; Summer 2026</span>
+                <span class="pd-mini-title">2026 St. Louis Public Pay Database &nearr;</span>
+                <span class="pd-mini-desc">Standardized payroll datasets across 80+ regional municipalities, schools &amp; agencies.</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- RIGHT: VISUAL LEAD STORY (HOSTED ON SITE!) -->
+          <article class="visual-lead-card">
+            <a href="stories/fiscal-2025-audit.html" class="card-thumb-link">
+              <img src="assets/images/stories/fiscal-2025-audit-lead.png" alt="Augustana University Fiscal 2025 operating deficit financial chart" />
+              <span class="thumb-pill">Full Story + 3 Live Flourish Charts</span>
             </a>
-          </h3>
-          <p class="lead-summary">
-            What started as a routine Missouri Sunshine Law request for the <em>Post-Dispatch</em>&rsquo;s regional public payroll database turned into an exclusive breaking scoop. After weeks of stalled records blamed on vague &ldquo;server issues,&rdquo; persistent follow-up with city officials led them to acknowledge for the first time that the monthlong blackout was a targeted cyberattack with &ldquo;malicious intent.&rdquo;
-          </p>
-          <div class="story-footer">
-            <a href="https://www.stltoday.com/news/local/crime-courts/article_f0e87556-7b1c-4ad5-b7b2-13c34d9034db.html" class="read-link" target="_blank" rel="noopener">Read at St. Louis Post-Dispatch &nearr;</a>
-            <span class="paywall-note">Subscriber link &middot; <a href="mailto:plcarbonneau23@ole.augie.edu?subject=PDF%20Tearsheet%20Request%20%E2%80%94%20Post-Dispatch%20Clips">Request editor PDF tearsheet</a></span>
-          </div>
-        </article>
-
-        <!-- 3-CARD INVESTIGATION GRID -->
-        <div class="card-grid">
-          <article class="story-card">
-            <div class="card-meta">
-              <span class="badge badge-navy">Financial Audit</span>
-              <span class="date">Dec 2026</span>
+            <div class="visual-card-body">
+              <div class="card-meta">
+                <span class="badge badge-navy">Financial Audit</span>
+                <span class="date">Dec 4, 2026</span>
+              </div>
+              <h3>
+                <a href="stories/fiscal-2025-audit.html">
+                  Fiscal 2025 audit shows wider operating deficit despite rising revenue
+                </a>
+              </h3>
+              <p>
+                Dissected audited financial statements, bond filings, and S&amp;P credit reports to explain why Augustana&rsquo;s operating deficit doubled since 2022 even as total revenue grew.
+              </p>
+              <a href="stories/fiscal-2025-audit.html" class="read-link">Read full story &amp; interactive charts &rarr;</a>
             </div>
-            <div class="card-pub">The Augustana Mirror</div>
-            <h3>
-              <a href="https://www.augiemirror.news/2026/12/04/fiscal-2025-audit-shows-wider-operating-deficit-despite-rising-revenue/" target="_blank" rel="noopener">
-                Fiscal 2025 audit shows wider operating deficit despite rising revenue
-              </a>
-            </h3>
-            <p>
-              Spent months dissecting audited financial statements, bond filings, and S&amp;P credit reports to explain why Augustana&rsquo;s operating deficit doubled since 2022 &mdash; with daily operations burning $9.1 million more cash than they brought in.
-            </p>
-            <a href="https://www.augiemirror.news/2026/12/04/fiscal-2025-audit-shows-wider-operating-deficit-despite-rising-revenue/" class="read-link" target="_blank" rel="noopener">Read investigation &nearr;</a>
+          </article>
+        </div>
+
+        <!-- SECOND ROW: 3 VISUAL HOSTED STORY CARDS -->
+        <div class="visual-card-grid">
+
+          <article class="visual-story-card">
+            <a href="stories/federal-eada-athletics.html" class="card-thumb-link">
+              <img src="assets/images/stories/federal-eada-athletics-lead.png" alt="Six years of federal EADA athletics financial filings graphic" />
+              <span class="thumb-pill">Full Story</span>
+            </a>
+            <div class="visual-card-body">
+              <div class="card-meta">
+                <span class="badge badge-navy">Federal Data</span>
+                <span class="date">Oct 2026</span>
+              </div>
+              <h3>
+                <a href="stories/federal-eada-athletics.html">
+                  Inside Augustana athletics&rsquo; filings: What 6 years of federal EADA data reveals
+                </a>
+              </h3>
+              <p>
+                Compiled six years of U.S. Department of Education EADA filings showing a nearly $6M surge in annual athletics spending amid a $72M arena and Division I hockey launch.
+              </p>
+              <a href="stories/federal-eada-athletics.html" class="read-link">Read full story &rarr;</a>
+            </div>
           </article>
 
-          <article class="story-card">
-            <div class="card-meta">
-              <span class="badge badge-navy">Federal Data</span>
-              <span class="date">Oct 2026</span>
+          <article class="visual-story-card">
+            <a href="stories/costs-of-viking-bold.html" class="card-thumb-link">
+              <img src="assets/images/stories/costs-of-viking-bold-lead.png" alt="The costs of Viking Bold financial ratio and debt chart" />
+              <span class="thumb-pill pill-gold">CMA Pinnacle Hon. Mention</span>
+            </a>
+            <div class="visual-card-body">
+              <div class="card-meta">
+                <span class="badge badge-gold">Investigative Finance</span>
+                <span class="date">Nov 2025</span>
+              </div>
+              <h3>
+                <a href="stories/costs-of-viking-bold.html">
+                  The costs of Viking Bold: Tuition rises as debt limits financial flexibility
+                </a>
+              </h3>
+              <p>
+                Analyzed a decade of IRS Form 990 filings and university debt ratios behind a 3.27% tuition hike and FY24 deficit. Includes comparative ratio charts.
+              </p>
+              <a href="stories/costs-of-viking-bold.html" class="read-link">Read full story &amp; charts &rarr;</a>
             </div>
-            <div class="card-pub">The Augustana Mirror</div>
-            <h3>
-              <a href="https://www.augiemirror.news/2026/10/02/inside-augustana-athletics-filings-what-6-years-of-federal-eada-data-reveals/" target="_blank" rel="noopener">
-                Inside Augustana athletics&rsquo; filings: What 6 years of federal EADA data reveals
-              </a>
-            </h3>
-            <p>
-              Analyzed six years of federal Equity in Athletics Disclosure Act filings to trace how annual athletics spending surged nearly $6 million amid a $72 million arena build and Division I hockey launch.
-            </p>
-            <a href="https://www.augiemirror.news/2026/10/02/inside-augustana-athletics-filings-what-6-years-of-federal-eada-data-reveals/" class="read-link" target="_blank" rel="noopener">Read investigation &nearr;</a>
           </article>
 
-          <article class="story-card">
-            <div class="card-meta">
-              <span class="badge badge-navy">Municipal Finance</span>
-              <span class="date">Sep 2026</span>
+          <article class="visual-story-card">
+            <a href="stories/asking-ask-augustana.html" class="card-thumb-link">
+              <img src="assets/images/stories/asking-ask-augustana-lead.png" alt="Testing Augustana University's new AI virtual assistant chatbot" />
+              <span class="thumb-pill">Full Story + 7 Test Screenshots</span>
+            </a>
+            <div class="visual-card-body">
+              <div class="card-meta">
+                <span class="badge badge-navy">AI Accountability</span>
+                <span class="date">Sep 2026</span>
+              </div>
+              <h3>
+                <a href="stories/asking-ask-augustana.html">
+                  Asking &ldquo;Ask Augustana&rdquo;: Putting the university&rsquo;s new chatbot to the test
+                </a>
+              </h3>
+              <p>
+                Systematically tested the university&rsquo;s new AI chatbot on financial aid, admissions, and campus rules &mdash; documenting where it helped and where it hallucinated.
+              </p>
+              <a href="stories/asking-ask-augustana.html" class="read-link">Read full story &rarr;</a>
             </div>
-            <div class="card-pub">St. Louis Post-Dispatch</div>
-            <h3>
-              <a href="https://www.stltoday.com/news/local/government-politics/article_dd20a007-2461-41ae-9ee4-df4f0978a0cc.html" target="_blank" rel="noopener">
-                University City is in budget crunch, considers cuts to pay, street repairs, tree trimming
-              </a>
-            </h3>
-            <p>
-              Co-reported with Nassim Benchaabane, auditing hundreds of pages of municipal budgets and Annual Comprehensive Financial Reports (ACFRs) to trace spending pressures and a struggling trash collection service.
-            </p>
-            <a href="https://www.stltoday.com/news/local/government-politics/article_dd20a007-2461-41ae-9ee4-df4f0978a0cc.html" class="read-link" target="_blank" rel="noopener">Read at Post-Dispatch &nearr;</a>
           </article>
+
         </div>
       </div>
     </section>
 
-    <!-- DATA TOOLS & MULTIMEDIA BAND -->
-    <section id="projects" class="section section-tinted">
+    <!-- DARK CONTRAST BAND: INTERACTIVE DATA, MAPS & VIDEO -->
+    <section id="interactive" class="section section-dark">
       <div class="container">
         <div class="section-head">
-          <div class="kicker">Data Tools &amp; Multimedia</div>
-          <h2>Public Databases, GIS Mapping &amp; Video</h2>
+          <div class="kicker kicker-light">Interactive Showcase</div>
+          <h2 class="heading-light">Live Charts, News Tools &amp; Spatial Video</h2>
+          <p class="section-sub-light">Explore actual interactive visualizations, public data tools, and GIS reporting straight from my published work.</p>
         </div>
 
-        <div class="project-feature">
-          <div class="project-video-wrap">
-            <iframe
-              src="https://www.youtube.com/embed/pT736mlIj44"
-              title="Sioux Falls Spatial Crime Audit — Parker Carbonneau"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen>
-            </iframe>
-          </div>
-          <div class="project-feature-copy">
-            <div class="card-meta">
-              <span class="badge badge-navy">ArcGIS Pro &amp; Video</span>
-              <span class="date">Spring 2026</span>
+        <!-- LIVE FLOURISH EMBED RIGHT ON HOMEPAGE -->
+        <div class="dark-showcase-block">
+          <div class="dark-showcase-header">
+            <div>
+              <span class="badge badge-dark-accent">Live Interactive Visualization &middot; Flourish</span>
+              <h3>Augustana Operating Deficit &amp; Financial Trend (FY2025 Audit)</h3>
+              <p>Built in Flourish from audited financial statements and bond filings. Hover or tap points to inspect exact figures &mdash; all three charts live inside the full story page.</p>
             </div>
-            <h3>Sioux Falls Spatial Crime Audit</h3>
-            <p>
-              To test campus safety perceptions against actual police records, I audited <strong>five years of Sioux Falls Police Department spatial crime data</strong> in ArcGIS Pro. The analysis tracked a spike in neighborhood property crimes alongside a <strong>43% decline in stolen vehicles</strong>, paired with video reporting and local interviews.
-            </p>
-            <p class="story-arc-note">
-              <strong>Reporting impact:</strong> Seeing how difficult it was to track campus incidents over time directly inspired me to launch <em>The Augustana Mirror</em>&rsquo;s public Campus Safety Log Tracker the following semester.
-            </p>
-            <a href="https://youtu.be/pT736mlIj44" class="read-link" target="_blank" rel="noopener">Watch on YouTube &nearr;</a>
+            <a href="stories/fiscal-2025-audit.html" class="btn btn-light">Read Full FY25 Audit Story &rarr;</a>
+          </div>
+          <div class="flourish-stage">
+            <div class="flourish-embed flourish-chart" data-src="visualisation/31071958">
+              <script src="https://public.flourish.studio/resources/embed.js"></script>
+            </div>
           </div>
         </div>
 
-        <div class="two-col-projects">
-          <article class="project-card">
-            <div class="card-meta">
-              <span class="badge badge-navy">Interactive Archive</span>
-              <span class="date">Fall 2026</span>
-            </div>
-            <h3>Augustana Campus Safety Log Tracker</h3>
-            <p>
-              Conceived and launched a public-facing dashboard for <em>The Augustana Mirror</em> that turns campus safety logs into an interactive map, filterable event archive, timeframe controls, and a downloadable raw CSV dataset for readers and student reporters.
-            </p>
-            <div class="project-links">
-              <a href="https://plcarbonneau.github.io/Augie-Safety-Tracker/" class="read-link" target="_blank" rel="noopener">Launch Live Tracker &nearr;</a>
-              <a href="https://github.com/plcarbonneau/Augie-Safety-Tracker" class="read-link muted-link" target="_blank" rel="noopener">GitHub Repo &nearr;</a>
-            </div>
-          </article>
+        <!-- TWO-COLUMN INTERACTIVE TRACKER + YOUTUBE VIDEO -->
+        <div class="dark-two-col">
 
-          <article class="project-card">
-            <div class="card-meta">
-              <span class="badge badge-navy">Regional Database</span>
-              <span class="date">Summer 2026</span>
+          <div class="dark-card">
+            <div class="dark-card-top">
+              <span class="badge badge-dark-accent">Live Public Data Tool &middot; Fall 2026</span>
+              <h3>Augustana Campus Safety Log Tracker</h3>
+              <p>Interactive map, filterable incident log, timeframe controls, and raw CSV download launched for <em>The Augustana Mirror</em>.</p>
             </div>
-            <h3>St. Louis Post-Dispatch 2026 Public Pay Database</h3>
-            <p>
-              Worked alongside journalist-developer Josh Renaud to wrangle public records requests and clean/standardize disjointed payroll datasets across <strong>80+ fragmented St. Louis-area municipalities</strong>, school districts, universities, libraries, fire districts, and police departments.
-            </p>
-            <div class="project-links">
-              <a href="https://graphics.stltoday.com/apps/payrolls/salaries_2026/" class="read-link" target="_blank" rel="noopener">Explore Public Pay Database &nearr;</a>
+            <div class="live-embed-frame">
+              <iframe
+                src="https://plcarbonneau.github.io/Augie-Safety-Tracker/"
+                title="Augustana Campus Safety Log Tracker live preview"
+                loading="lazy">
+              </iframe>
             </div>
-          </article>
+            <div class="dark-card-footer">
+              <a href="https://plcarbonneau.github.io/Augie-Safety-Tracker/" class="dark-link" target="_blank" rel="noopener">Open Full-Screen Tracker &nearr;</a>
+              <a href="https://github.com/plcarbonneau/Augie-Safety-Tracker" class="dark-link-muted" target="_blank" rel="noopener">GitHub Repo &nearr;</a>
+            </div>
+          </div>
+
+          <div class="dark-card">
+            <div class="dark-card-top">
+              <span class="badge badge-dark-accent">ArcGIS Pro &amp; Video &middot; Spring 2026</span>
+              <h3>Sioux Falls Spatial Crime Audit</h3>
+              <p>Audited 5 years of SFPD spatial crime data (tracking property-crime spikes and a 43% drop in stolen vehicles) &mdash; the project that sparked the Campus Safety Log Tracker.</p>
+            </div>
+            <div class="project-video-wrap dark-video">
+              <iframe
+                src="https://www.youtube.com/embed/pT736mlIj44"
+                title="Sioux Falls Spatial Crime Audit — Parker Carbonneau"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="dark-card-footer">
+              <a href="https://youtu.be/pT736mlIj44" class="dark-link" target="_blank" rel="noopener">Watch on YouTube &nearr;</a>
+              <a href="stories/alcohol-referrals.html" class="dark-link-muted">Read Clery Safety Follow-Up &rarr;</a>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
 
-    <!-- FILTERABLE CLIPS ARCHIVE -->
-    <section id="clips" class="section">
+    <!-- MORE HOSTED VISUAL STORIES + FILTERABLE ARCHIVE -->
+    <section id="archive" class="section">
       <div class="container">
         <div class="section-head clips-header">
           <div>
-            <div class="kicker">Selected Clip Archive</div>
-            <h2>More Published Work</h2>
+            <div class="kicker">Complete Clip Archive</div>
+            <h2>More Hosted Stories &amp; Published Clips</h2>
           </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter clips by beat">
+          <div class="filter-bar" role="tablist" aria-label="Filter clips by category">
             <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="hosted" role="tab" aria-selected="false">Full Stories Here</button>
             <button class="filter-btn" data-filter="awards" role="tab" aria-selected="false">Award Winners</button>
-            <button class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data &amp; Tech</button>
-            <button class="filter-btn" data-filter="policy" role="tab" aria-selected="false">Policy &amp; Accountability</button>
+            <button class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data &amp; Charts</button>
+            <button class="filter-btn" data-filter="policy" role="tab" aria-selected="false">Policy &amp; Watchdog</button>
           </div>
         </div>
 
-        <div class="clip-list" id="clip-list">
+        <div class="archive-visual-list" id="clip-list">
 
-          <a class="clip-row" data-cats="awards data policy" href="https://www.augiemirror.news/2025/11/21/the-costs-of-viking-bold-tuition-rises-as-debt-limits-financial-flexibility/" target="_blank" rel="noopener">
-            <div class="clip-date">Nov 2025</div>
-            <div class="clip-body">
-              <div class="clip-top">
-                <span class="clip-title">The costs of Viking Bold: Tuition rises as debt limits financial flexibility</span>
-                <span class="badge badge-gold">CMA Pinnacle Hon. Mention</span>
-              </div>
-              <p class="clip-desc">Analyzed a decade of IRS Form 990 filings and university debt obligations behind a 3.27% tuition hike and $2.6M FY24 deficit.</p>
-              <span class="clip-source">The Augustana Mirror &middot; Investigative Story</span>
-            </div>
-            <div class="clip-arrow">&nearr;</div>
-          </a>
-
-          <a class="clip-row" data-cats="awards policy" href="https://www.augiemirror.news/2025/12/05/student-petition-against-library-overhaul-sees-rapid-growth-as-leaders-call-for-patience-participation/" target="_blank" rel="noopener">
-            <div class="clip-date">Dec 2025</div>
-            <div class="clip-body">
+          <a class="archive-row" data-cats="hosted awards policy" href="stories/library-petition.html">
+            <img class="archive-thumb" src="assets/images/stories/library-petition-lead.jpg" alt="Mikkelsen Library student petition coverage" />
+            <div class="archive-body">
               <div class="clip-top">
                 <span class="clip-title">Student petition against library overhaul sees rapid growth as leaders call for &lsquo;patience,&rsquo; participation</span>
                 <span class="badge badge-gold">CMA Pinnacle 2nd Place</span>
+                <span class="badge badge-navy">Full Story</span>
               </div>
-              <p class="clip-desc">Fast-turnaround campus accountability reporting on a 1,300+ signature petition over proposed Mikkelsen Library changes.</p>
-              <span class="clip-source">The Augustana Mirror &middot; General News</span>
+              <p class="clip-desc">Fast-turnaround accountability reporting on a 1,300+ signature campus petition over proposed Mikkelsen Library changes.</p>
+              <span class="clip-source">The Augustana Mirror &middot; Dec 2025 &middot; General News</span>
             </div>
-            <div class="clip-arrow">&nearr;</div>
+            <div class="clip-arrow">&rarr;</div>
           </a>
 
-          <a class="clip-row" data-cats="policy data" href="https://www.augiemirror.news/2025/09/26/dei-office-replaced-amid-federal-pressure/" target="_blank" rel="noopener">
-            <div class="clip-date">Sep 2025</div>
-            <div class="clip-body">
+          <a class="archive-row" data-cats="hosted policy data" href="stories/dei-office-replaced.html">
+            <img class="archive-thumb" src="assets/images/stories/dei-office-replaced-lead.jpg" alt="Office of Diversity, Equity and Inclusion sign" />
+            <div class="archive-body">
               <div class="clip-top">
                 <span class="clip-title">DEI office replaced amid federal pressure</span>
+                <span class="badge badge-navy">Full Story</span>
               </div>
-              <p class="clip-desc">Broke news on the quiet dissolution of Augustana&rsquo;s DEI office, using Wayback Machine web archives to trace policy removals alongside federal funding warnings.</p>
-              <span class="clip-source">The Augustana Mirror &middot; Accountability</span>
+              <p class="clip-desc">Broke news on the quiet dissolution of Augustana&rsquo;s DEI office using Wayback Machine web archives to trace policy removals alongside federal funding warnings.</p>
+              <span class="clip-source">The Augustana Mirror &middot; Sep 2025 &middot; Wayback Machine OSINT</span>
             </div>
-            <div class="clip-arrow">&nearr;</div>
+            <div class="clip-arrow">&rarr;</div>
           </a>
 
-          <a class="clip-row" data-cats="data" href="https://www.augiemirror.news/2026/09/25/asking-ask-augustana-putting-the-universitys-new-chatbot-to-the-test/" target="_blank" rel="noopener">
-            <div class="clip-date">Sep 2026</div>
-            <div class="clip-body">
+          <a class="archive-row" data-cats="hosted data" href="stories/augustana-hockey.html">
+            <img class="archive-thumb" src="assets/images/stories/augustana-hockey-lead.png" alt="Augustana Hockey analytics graphic" />
+            <div class="archive-body">
               <div class="clip-top">
-                <span class="clip-title">Asking &ldquo;Ask Augustana&rdquo;: Putting the university&rsquo;s new chatbot to the test</span>
+                <span class="clip-title">Punching above their weight: An anatomy of Augustana Hockey&rsquo;s historic start</span>
+                <span class="badge badge-navy">Full Story + Live Flourish Chart</span>
               </div>
-              <p class="clip-desc">Systematic accuracy test of the university&rsquo;s new AI virtual assistant across admissions, financial aid, and campus policy queries.</p>
-              <span class="clip-source">The Augustana Mirror &middot; Tech Accountability</span>
+              <p class="clip-desc">Sports analytics and feature reporting breaking down the No. 10 Vikings&rsquo; 9-0-3 start in Division I hockey.</p>
+              <span class="clip-source">The Augustana Mirror &middot; Nov 2026 &middot; Sports Data</span>
             </div>
-            <div class="clip-arrow">&nearr;</div>
+            <div class="clip-arrow">&rarr;</div>
           </a>
 
-          <a class="clip-row" data-cats="policy" href="https://www.augiemirror.news/2026/10/23/all-roads-lead-to-pierre-ahlers-and-rhoden-face-off-for-south-dakotas-top-office/" target="_blank" rel="noopener">
-            <div class="clip-date">Oct 2026</div>
-            <div class="clip-body">
+          <a class="archive-row" data-cats="hosted data policy" href="stories/alcohol-referrals.html">
+            <img class="archive-thumb" src="assets/images/stories/alcohol-referrals-lead.png" alt="Campus safety Clery Act report chart" />
+            <div class="archive-body">
+              <div class="clip-top">
+                <span class="clip-title">Alcohol referrals double, crime falls in safety report</span>
+                <span class="badge badge-navy">Full Story</span>
+              </div>
+              <p class="clip-desc">Annual federal Clery Act safety data breakdown tracking doubling judicial alcohol referrals alongside falling overall campus crime.</p>
+              <span class="clip-source">The Augustana Mirror &middot; Nov 2026 &middot; Clery Act Data</span>
+            </div>
+            <div class="clip-arrow">&rarr;</div>
+          </a>
+
+          <a class="archive-row archive-row-compact" data-cats="policy" href="https://www.augiemirror.news/2026/10/23/all-roads-lead-to-pierre-ahlers-and-rhoden-face-off-for-south-dakotas-top-office/" target="_blank" rel="noopener">
+            <div class="archive-date-pill">Oct 2026</div>
+            <div class="archive-body">
               <div class="clip-top">
                 <span class="clip-title">All roads lead to Pierre: Ahlers and Rhoden face off for South Dakota&rsquo;s top office</span>
               </div>
-              <p class="clip-desc">South Dakota gubernatorial voter guide comparing candidate policy platforms through debate transcripts, interviews, and written questionnaires.</p>
+              <p class="clip-desc">South Dakota gubernatorial voter guide comparing platforms via debate transcripts, interviews, and written questionnaires.</p>
               <span class="clip-source">The Augustana Mirror &middot; State Politics</span>
             </div>
             <div class="clip-arrow">&nearr;</div>
           </a>
 
-          <a class="clip-row" data-cats="policy" href="https://www.augiemirror.news/2026/10/30/new-federal-guidance-limits-international-student-internships/" target="_blank" rel="noopener">
-            <div class="clip-date">Oct 2026</div>
-            <div class="clip-body">
+          <a class="archive-row archive-row-compact" data-cats="policy" href="https://www.augiemirror.news/2026/10/30/new-federal-guidance-limits-international-student-internships/" target="_blank" rel="noopener">
+            <div class="archive-date-pill">Oct 2026</div>
+            <div class="archive-body">
               <div class="clip-top">
                 <span class="clip-title">New federal guidance limits international student internships</span>
               </div>
@@ -327,38 +404,26 @@
             <div class="clip-arrow">&nearr;</div>
           </a>
 
-          <a class="clip-row" data-cats="data" href="https://www.augiemirror.news/2026/11/20/alcohol-referrals-double-crime-falls-in-safety-report/" target="_blank" rel="noopener">
-            <div class="clip-date">Nov 2026</div>
-            <div class="clip-body">
-              <div class="clip-top">
-                <span class="clip-title">Alcohol referrals double, crime falls in safety report</span>
-              </div>
-              <p class="clip-desc">Clery Act data analysis showing judicial alcohol referrals doubling year-over-year while overall reported campus crime fell.</p>
-              <span class="clip-source">The Augustana Mirror &middot; Data Reporting</span>
-            </div>
-            <div class="clip-arrow">&nearr;</div>
-          </a>
-
-          <a class="clip-row" data-cats="policy data" href="https://www.augiemirror.news/2024/10/25/im28-sparks-debate-amongst-south-dakotans/" target="_blank" rel="noopener">
-            <div class="clip-date">Oct 2024</div>
-            <div class="clip-body">
+          <a class="archive-row archive-row-compact" data-cats="policy data" href="https://www.augiemirror.news/2024/10/25/im28-sparks-debate-amongst-south-dakotans/" target="_blank" rel="noopener">
+            <div class="archive-date-pill">Oct 2024</div>
+            <div class="archive-body">
               <div class="clip-top">
                 <span class="clip-title">IM28 sparks debate amongst South Dakotans</span>
               </div>
-              <p class="clip-desc">Interviewed state legislative leaders and analyzed fiscal notes to clarify conflicting revenue projections around South Dakota&rsquo;s grocery tax ballot measure.</p>
+              <p class="clip-desc">Interviewed state lawmakers and dissected fiscal notes to clarify conflicting revenue projections around South Dakota&rsquo;s grocery tax ballot measure.</p>
               <span class="clip-source">The Augustana Mirror &middot; State Policy</span>
             </div>
             <div class="clip-arrow">&nearr;</div>
           </a>
 
-          <a class="clip-row" data-cats="awards" href="https://www.augiemirror.news/2025/05/09/freshman-competitive-cubers-race-against-the-clock/" target="_blank" rel="noopener">
-            <div class="clip-date">May 2025</div>
-            <div class="clip-body">
+          <a class="archive-row archive-row-compact" data-cats="awards" href="https://www.augiemirror.news/2025/05/09/freshman-competitive-cubers-race-against-the-clock/" target="_blank" rel="noopener">
+            <div class="archive-date-pill">May 2025</div>
+            <div class="archive-body">
               <div class="clip-top">
                 <span class="clip-title">Freshman competitive cuber&rsquo;s race against the clock</span>
-                <span class="badge badge-gold">CMA Pinnacle 2nd Place</span>
+                <span class="badge badge-gold">CMA Pinnacle 2nd Place (Div. III)</span>
               </div>
-              <p class="clip-desc">Nationally honored Division III profile feature showcasing human-centered narrative reporting beyond the spreadsheets.</p>
+              <p class="clip-desc">Nationally honored narrative profile showcasing scene-setting and character reporting beyond data journalism.</p>
               <span class="clip-source">The Augustana Mirror &middot; Profile Feature</span>
             </div>
             <div class="clip-arrow">&nearr;</div>
@@ -367,17 +432,17 @@
         </div>
 
         <div class="archive-more">
-          <a href="https://www.augiemirror.news/author/parker/" class="read-link" target="_blank" rel="noopener">Browse full Augustana Mirror archive &nearr;</a>
+          <a href="https://www.augiemirror.news/author/parker/" class="read-link" target="_blank" rel="noopener">View all 40+ bylines on The Augustana Mirror &nearr;</a>
         </div>
       </div>
     </section>
 
-    <!-- RESUME, AWARDS & TOOLKIT -->
+    <!-- RESUME, HONORS & TOOLKIT -->
     <section id="resume" class="section section-tinted">
       <div class="container">
         <div class="section-head">
           <div class="kicker">Background &amp; Credentials</div>
-          <h2>Experience, Awards &amp; Toolkit</h2>
+          <h2>Experience, Honors &amp; Toolkit</h2>
         </div>
 
         <div class="resume-grid">
@@ -386,14 +451,14 @@
               <div class="tl-date">Jun &ndash; Aug 2026</div>
               <div>
                 <h4>Data Journalism Intern &mdash; St. Louis Post-Dispatch</h4>
-                <p>Broke exclusive cyberattack scoop in University City via Sunshine Law requests; standardized 80+ municipal payroll datasets for 2026 <em>Public Pay</em>; co-reported ACFR/municipal budget investigation.</p>
+                <p>Broke exclusive cyberattack scoop in University City via Sunshine Law requests; standardized 80+ municipal payroll datasets for 2026 <em>Public Pay</em>; co-reported municipal budget &amp; ACFR investigation.</p>
               </div>
             </div>
             <div class="timeline-item">
               <div class="tl-date">Feb 2024 &ndash; Present</div>
               <div>
                 <h4>Editor-in-Chief &amp; Former News Editor &mdash; The Augustana Mirror</h4>
-                <p>Lead newsroom strategy, beat assignments, and AP Style editing. Produced 3 print &amp; 5 digital issues, wrote 15 stories, and edited 84 stories in Fall 2026, leading staff to 5th Place ACP Best in Show.</p>
+                <p>Direct editorial coverage, beat assignments, and AP Style editing. Produced 3 print &amp; 5 digital issues, wrote 15 stories, and edited 84 stories in Fall 2026 (5th Place, ACP Best in Show).</p>
               </div>
             </div>
             <div class="timeline-item">
@@ -419,7 +484,7 @@
             <div class="download-card">
               <div class="kicker">One-Page Resume</div>
               <h3>Download Print-Ready PDF</h3>
-              <p>Updated December 2026 with <em>St. Louis Post-Dispatch</em> experience, 2026 national Pinnacle honors, and clickable clips.</p>
+              <p>Updated December 2026 with <em>St. Louis Post-Dispatch</em> experience, 2026 national Pinnacle awards, and clickable clips.</p>
               <a href="assets/Parker_Carbonneau_Resume_2027.pdf" class="btn btn-primary btn-full" target="_blank" rel="noopener">Open / Download PDF &nearr;</a>
             </div>
 
@@ -443,14 +508,14 @@
       </div>
     </section>
 
-    <!-- CONTACT / FOOTER -->
+    <!-- CONTACT -->
     <section id="contact" class="section contact-section">
       <div class="container contact-inner">
         <div class="contact-copy">
           <div class="kicker">Contact &amp; Availability</div>
           <h2>Let&rsquo;s talk reporting, fellowships, or 2027 roles.</h2>
           <p>
-            Graduating in May 2027 and open to full-time investigative/data reporting jobs, post-grad fellowships, and summer internships nationwide. Editors welcome to reach out for PDF tearsheets of paywalled <em>St. Louis Post-Dispatch</em> clips or references.
+            Graduating in May 2027 and open to full-time investigative/data reporting jobs, post-grad fellowships, and summer internships nationwide. Editors are welcome to reach out for PDF tearsheets of paywalled <em>St. Louis Post-Dispatch</em> clips or references.
           </p>
         </div>
         <div class="contact-links">
@@ -479,13 +544,13 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; 2026 Parker Carbonneau &middot; Sioux Falls, SD</span>
-      <span>Built for clean reading &amp; fast clip verification</span>
+      <span>Investigative &amp; Data Journalism Portfolio</span>
     </div>
   </footer>
 
   <script>
     const buttons = document.querySelectorAll('.filter-btn');
-    const rows = document.querySelectorAll('.clip-row');
+    const rows = document.querySelectorAll('.archive-row');
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
         buttons.forEach(b => {
