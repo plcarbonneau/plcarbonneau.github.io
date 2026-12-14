@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
 
@@ -32,7 +32,8 @@
       <nav class="main-nav" aria-label="Primary navigation">
         <a href="#investigations">Investigations</a>
         <a href="#interactive">Data &amp; Visuals</a>
-        <a href="#archive">Full Archive</a>
+        <a href="#print-design">Print Design</a>
+        <a href="#archive">Archive</a>
         <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
         <a href="assets/Parker_Carbonneau_Resume_2027.pdf" class="nav-cta" target="_blank" rel="noopener">Resume PDF &nearr;</a>
@@ -41,6 +42,7 @@
     <nav class="mobile-subnav" aria-label="Mobile section navigation">
       <a href="#investigations">Investigations</a>
       <a href="#interactive">Data &amp; Visuals</a>
+      <a href="#print-design">Print Design</a>
       <a href="#archive">Archive</a>
       <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
@@ -141,11 +143,14 @@
                 What began as a routine Missouri Sunshine Law request for the <em>Post-Dispatch</em>&rsquo;s regional payroll database turned into an exclusive scoop. Persistent follow-up on weeks of stalled records pushed officials to confirm the monthlong outage was a targeted cyberattack with &ldquo;malicious intent.&rdquo;
               </p>
 
-              <div class="scoop-steps" aria-label="How the scoop developed">
-                <div class="scoop-step"><span>01</span>Sunshine Law Request</div>
-                <div class="scoop-step"><span>02</span>Weeks of &ldquo;Server Issues&rdquo;</div>
-                <div class="scoop-step"><span>03</span>Persistent Follow-Up</div>
-                <div class="scoop-step"><span>04</span>Cyberattack Confirmed</div>
+              <div class="scoop-steps" role="tablist" aria-label="How the scoop developed — click a step">
+                <button type="button" class="scoop-step active" data-step="0"><span>01</span>Sunshine Law Request</button>
+                <button type="button" class="scoop-step" data-step="1"><span>02</span>Weeks of &ldquo;Server Issues&rdquo;</button>
+                <button type="button" class="scoop-step" data-step="2"><span>03</span>Persistent Follow-Up</button>
+                <button type="button" class="scoop-step" data-step="3"><span>04</span>Cyberattack Confirmed</button>
+              </div>
+              <div class="scoop-detail" id="scoop-detail">
+                <strong>Step 01 &mdash; Records Request:</strong> Requested 2025 payroll records from University City as part of standardizing 80+ municipal agencies for the <em>Post-Dispatch</em>&rsquo;s 2026 Public Pay database.
               </div>
 
               <div class="story-footer">
@@ -274,20 +279,33 @@
           <p class="section-sub-light">Explore actual interactive visualizations, public data tools, and GIS reporting straight from my published work.</p>
         </div>
 
-        <!-- LIVE FLOURISH EMBED RIGHT ON HOMEPAGE -->
+        <!-- TABBED 4-CHART LIVE FLOURISH DATA DESK -->
         <div class="dark-showcase-block">
           <div class="dark-showcase-header">
             <div>
-              <span class="badge badge-dark-accent">Live Interactive Visualization &middot; Flourish</span>
-              <h3>Augustana Operating Deficit &amp; Financial Trend (FY2025 Audit)</h3>
-              <p>Built in Flourish from audited financial statements and bond filings. Hover or tap points to inspect exact figures &mdash; all three charts live inside the full story page.</p>
+              <span class="badge badge-dark-accent">Interactive Data Desk &middot; 4 Live Flourish Charts</span>
+              <h3 id="flourish-title">Operating Expenses &amp; Growth (FY2025 Audit)</h3>
+              <p id="flourish-desc">Built in Flourish from audited FY2025 financial statements and bond filings. Switch tabs below to explore all four interactive charts live on the page.</p>
             </div>
-            <a href="stories/fiscal-2025-audit.html" class="btn btn-light">Read Full FY25 Audit Story &rarr;</a>
+            <a href="stories/fiscal-2025-audit.html" id="flourish-story-link" class="btn btn-light">Read Full FY25 Audit Story &rarr;</a>
           </div>
+
+          <div class="chart-tabs" role="tablist" aria-label="Switch live Flourish visualization">
+            <button type="button" class="chart-tab active" data-chart="31071958" data-title="Operating Expenses &amp; Growth (FY2025 Audit)" data-desc="Built in Flourish from audited FY2025 financial statements and bond filings tracing instruction, auxiliary, and debt-linked costs." data-link="stories/fiscal-2025-audit.html" data-link-label="Read Full FY25 Audit Story &rarr;">01 &middot; Expenses &amp; Growth</button>
+            <button type="button" class="chart-tab" data-chart="31072270" data-title="Unrestricted Net Assets / UNAEP (FY2025 Audit)" data-desc="Subtracting $110.9M tied up in campus buildings and equipment from $71.4M in unrestricted net assets leaves negative $39.5M UNAEP." data-link="stories/fiscal-2025-audit.html" data-link-label="Read Full FY25 Audit Story &rarr;">02 &middot; Net Assets (UNAEP)</button>
+            <button type="button" class="chart-tab" data-chart="31072210" data-title="Bond Covenants &amp; Debt Coverage (FY2025 Audit)" data-desc="Multi-year municipal bond filings showing how Augustana meets its 3.0&times; covenant ratio as debt payments step up in 2027 and 2037." data-link="stories/fiscal-2025-audit.html" data-link-label="Read Full FY25 Audit Story &rarr;">03 &middot; Bond Covenants</button>
+            <button type="button" class="chart-tab" data-chart="30923548" data-title="Augustana D-I Hockey Analytics (Historic 9-0-3 Start)" data-desc="Interactive NCAA Division I scatter visualization dissecting how Augustana Hockey surged into the national top 10 in its fourth varsity season." data-link="stories/augustana-hockey.html" data-link-label="Read Full Hockey Analytics Story &rarr;">04 &middot; D-I Hockey Analytics</button>
+          </div>
+
           <div class="flourish-stage">
-            <div class="flourish-embed flourish-chart" data-src="visualisation/31071958">
-              <script src="https://public.flourish.studio/resources/embed.js"></script>
-            </div>
+            <iframe
+              id="flourish-iframe"
+              src="https://flo.uri.sh/visualisation/31071958/embed"
+              title="Interactive Flourish data visualization by Parker Carbonneau"
+              frameborder="0"
+              scrolling="no"
+              style="width:100%; height:540px;">
+            </iframe>
           </div>
         </div>
 
@@ -337,6 +355,143 @@
               <a href="stories/alcohol-referrals.html" class="dark-link-muted">Read Clery Safety Follow-Up &rarr;</a>
             </div>
           </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PRINT FRONT-PAGE NEWSSTAND CAROUSEL -->
+    <section id="print-design" class="section section-tinted">
+      <div class="container">
+        <div class="section-head newsstand-head">
+          <div>
+            <div class="kicker">Print Design &amp; Layout &middot; Adobe InDesign</div>
+            <h2><em>The Augustana Mirror</em> Front Pages (2025&ndash;2026)</h2>
+            <p class="section-sub">Click any broadsheet to open the full-screen reader and zoom in to inspect headlines, data graphics, and layout typography.</p>
+          </div>
+          <div class="newsstand-controls">
+            <button type="button" class="carousel-nav-btn" id="fp-prev" aria-label="Scroll front pages left">&larr;</button>
+            <button type="button" class="carousel-nav-btn" id="fp-next" aria-label="Scroll front pages right">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="filter-bar fp-filter-bar" role="tablist" aria-label="Filter print front pages">
+          <button type="button" class="fp-filter-btn active" data-fp-filter="all">All Issues <span class="f-count">12</span></button>
+          <button type="button" class="fp-filter-btn" data-fp-filter="2026">2026 <span class="f-count">6</span></button>
+          <button type="button" class="fp-filter-btn" data-fp-filter="2025">2025 <span class="f-count">6</span></button>
+          <button type="button" class="fp-filter-btn" data-fp-filter="data-fp">Data Front Pages <span class="f-count">3</span></button>
+          <button type="button" class="fp-filter-btn" data-fp-filter="satire">Satire Editions <span class="f-count">2</span></button>
+        </div>
+
+        <div class="fp-carousel" id="fp-carousel" tabindex="0" aria-label="Broadsheet front page gallery">
+
+          <button type="button" class="fp-card" data-fp-cats="2026" data-img="assets/images/frontpages/2026-11-20-school-of-music.jpg" data-date="Nov. 20, 2026 · Vol. CXVI No. 3" data-title="School of Music Renamed &amp; National Convention Honors" data-note="Editor-in-Chief edition featuring the Schultz School of Music gift and coverage of The Mirror placing 5th in ACP Best in Show." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2026-11-20-school-of-music.jpg" alt="The Augustana Mirror front page, Nov. 20, 2026: School of Music Renamed" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Nov. 20, 2026</span>
+              <span class="fp-title">School of Music Renamed</span>
+              <span class="fp-tag">Editor-in-Chief</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2026" data-img="assets/images/frontpages/2026-10-23-election-special.jpg" data-date="Oct. 23, 2026 · Vol. CXVI No. 2" data-title="Election Special: All Roads Lead to Pierre" data-note="Custom Election Special nameplate and two-candidate gubernatorial policy package written and designed for South Dakota's 2026 governor's race." data-story="stories/all-roads-lead-to-pierre.html">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2026-10-23-election-special.jpg" alt="The Augustana Mirror Election Special front page, Oct. 23, 2026" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Oct. 23, 2026</span>
+              <span class="fp-title">Election Special: All Roads Lead to Pierre</span>
+              <span class="fp-tag tag-crimson">Election Special</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2026 data-fp" data-img="assets/images/frontpages/2026-10-02-enrollment-record.jpg" data-date="Oct. 2, 2026 · Vol. CXV No. 4" data-title="Another Record-Breaking Year (Enrollment Chart)" data-note="Data-led front page anchored by a custom 5-year undergraduate and graduate enrollment growth bar chart by Parker Carbonneau." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2026-10-02-enrollment-record.jpg" alt="The Augustana Mirror front page, Oct. 2, 2026: Enrollment Growth Continues" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Oct. 2, 2026</span>
+              <span class="fp-title">Another Record-Breaking Year</span>
+              <span class="fp-tag tag-navy">Data Front Page</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2026 data-fp" data-img="assets/images/frontpages/2026-05-01-mayoral-race-humanities.jpg" data-date="May 1, 2026 · Vol. CXIV No. 6" data-title="The Race to Replace TenHaken &amp; Humanities Rebound" data-note="Sioux Falls mayoral forum coverage paired with a 10-year Academic Fact Book majors trend chart reported and built by Parker Carbonneau." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2026-05-01-mayoral-race-humanities.jpg" alt="The Augustana Mirror front page, May 1, 2026: Race to Replace TenHaken" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">May 1, 2026</span>
+              <span class="fp-title">Race to Replace TenHaken &amp; Majors Chart</span>
+              <span class="fp-tag tag-navy">Data Front Page</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2026 satire" data-img="assets/images/frontpages/2026-03-27-smirror-satire.jpg" data-date="March 27, 2026 · Vol. CXIV No. 5" data-title="The Augustana Smirror: Stav-skou Mega Tower" data-note="Annual April Fools satire issue featuring custom parody nameplate, crayon architectural blueprint, and satirical campus governance reporting." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2026-03-27-smirror-satire.jpg" alt="The Augustana Smirror April Fools front page, March 27, 2026" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">March 27, 2026</span>
+              <span class="fp-title">Smirror: Task Force to Stack Towers</span>
+              <span class="fp-tag">Satire Edition</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2026" data-img="assets/images/frontpages/2026-02-27-sd-supreme-court.jpg" data-date="Feb. 27, 2026 · Vol. CXIV No. 4" data-title="Order in the Recital Hall: SD Supreme Court Visit" data-note="South Dakota Supreme Court campus visit paired with a right-rail campus space-utilization report by Parker Carbonneau." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2026-02-27-sd-supreme-court.jpg" alt="The Augustana Mirror front page, Feb. 27, 2026: Order in the Recital Hall" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Feb. 27, 2026</span>
+              <span class="fp-title">Order in the Recital Hall</span>
+              <span class="fp-tag">News Front</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2025 data-fp" data-img="assets/images/frontpages/2025-11-21-costs-of-viking-bold.jpg" data-date="Nov. 21, 2025 · Vol. CXIV No. 3" data-title="The Costs of Viking Bold (CMA Pinnacle Hon. Mention)" data-note="Flagship front-page investigative package anchored by a 10-year IRS Form 990 multi-line chart comparing university expenses, earned revenue, and donations." data-story="stories/costs-of-viking-bold.html">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2025-11-21-costs-of-viking-bold.jpg" alt="The Augustana Mirror front page, Nov. 21, 2025: The Costs of Viking Bold" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Nov. 21, 2025</span>
+              <span class="fp-title">The Costs of Viking Bold</span>
+              <span class="fp-tag tag-gold">Pinnacle Hon. Mention &middot; Data</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2025" data-img="assets/images/frontpages/2025-10-24-reimagining-campus.jpg" data-date="Oct. 24, 2025 · Vol. CXIV No. 2" data-title="Reimagining Campus Spaces &amp; MediaFest25" data-note="Lead financial &amp; space-utilization coverage reported and photographed by Parker Carbonneau alongside national MediaFest25 awards coverage." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2025-10-24-reimagining-campus.jpg" alt="The Augustana Mirror front page, Oct. 24, 2025: Reimagining Campus Spaces" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Oct. 24, 2025</span>
+              <span class="fp-title">Reimagining Campus Spaces</span>
+              <span class="fp-tag">Reporting &amp; Photo</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2025" data-img="assets/images/frontpages/2025-09-26-crowded-dei.jpg" data-date="Sept. 26, 2025 · Vol. CXVII No. 1" data-title="Record Enrollment &amp; DEI Office Replaced" data-note="Double-byline front page featuring record freshman enrollment analysis and the breaking Wayback Machine accountability scoop on Augustana's DEI office." data-story="stories/dei-office-replaced.html">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2025-09-26-crowded-dei.jpg" alt="The Augustana Mirror front page, Sept. 26, 2025: Does It Feel Crowded In Here?" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Sept. 26, 2025</span>
+              <span class="fp-title">Record Enrollment &amp; DEI Scoop</span>
+              <span class="fp-tag">Double Front Byline</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2025" data-img="assets/images/frontpages/2025-05-02-elmen-renovation.jpg" data-date="May 2, 2025 · Vol. CXVI No. 6" data-title="Elmen Center $3M Renovation &amp; IPO Departure" data-note="Major campus capital-project render lead paired with Parker's reporting and photography on International Programs Office leadership changes." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2025-05-02-elmen-renovation.jpg" alt="The Augustana Mirror front page, May 2, 2025: Elmen Center $3M Renovation" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">May 2, 2025</span>
+              <span class="fp-title">Elmen Center $3M Renovation</span>
+              <span class="fp-tag">News Front</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2025 satire" data-img="assets/images/frontpages/2025-04-04-smirror-satire.jpg" data-date="April 4, 2025 · Vol. CXV No. 5" data-title="The Augustana Smirror: ASA Express" data-note="2025 April Fools satire front page riffing on campus Lyft transportation coverage with custom signage photo staging." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2025-04-04-smirror-satire.jpg" alt="The Augustana Smirror front page, April 4, 2025: ASA Express" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">April 4, 2025</span>
+              <span class="fp-title">Smirror: ASA Drops Lyft</span>
+              <span class="fp-tag">Satire Edition</span>
+            </div>
+          </button>
+
+          <button type="button" class="fp-card" data-fp-cats="2025" data-img="assets/images/frontpages/2025-02-28-cas-restructuring.jpg" data-date="Feb. 28, 2025 · Vol. CXIV No. 4" data-title="Provost Moves Forward With CAS Restructuring" data-note="Governance front page anchored by an organizational chart unpacking Augustana's College of Arts &amp; Sciences academic restructuring." data-story="">
+            <div class="fp-sheet"><img src="assets/images/frontpages/2025-02-28-cas-restructuring.jpg" alt="The Augustana Mirror front page, Feb. 28, 2025: CAS Restructuring" loading="lazy" /></div>
+            <div class="fp-meta">
+              <span class="fp-date">Feb. 28, 2025</span>
+              <span class="fp-title">CAS Academic Restructuring</span>
+              <span class="fp-tag">Governance Front</span>
+            </div>
+          </button>
 
         </div>
       </div>
@@ -695,7 +850,29 @@
     </div>
   </footer>
 
+  <!-- FULL-SCREEN BROADSHEET LIGHTBOX -->
+  <div class="lightbox" id="fp-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Front page reader">
+    <div class="lightbox-bar">
+      <div class="lightbox-info">
+        <span class="lb-date" id="lb-date"></span>
+        <strong class="lb-title" id="lb-title"></strong>
+      </div>
+      <div class="lightbox-actions">
+        <a href="#" class="lb-btn lb-story-btn" id="lb-story" style="display:none;">Read Full Story &rarr;</a>
+        <button type="button" class="lb-btn" id="lb-zoom">Zoom In (+)</button>
+        <button type="button" class="lb-btn" id="lb-prev" aria-label="Previous issue">&larr;</button>
+        <button type="button" class="lb-btn" id="lb-next" aria-label="Next issue">&rarr;</button>
+        <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close lightbox">&times; Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lb-stage">
+      <img id="lb-img" src="" alt="" />
+    </div>
+    <div class="lightbox-caption" id="lb-note"></div>
+  </div>
+
   <script>
+    // 1. Archive category filter
     const buttons = document.querySelectorAll('.filter-btn');
     const rows = document.querySelectorAll('.archive-row');
     buttons.forEach(btn => {
@@ -714,16 +891,146 @@
       });
     });
 
+    // 2. Interactive Post-Dispatch Scoop Stepper
+    const scoopDetails = [
+      '<strong>Step 01 &mdash; Records Request:</strong> Requested 2025 payroll records from University City as part of standardizing 80+ municipal agencies for the <em>Post-Dispatch</em>&rsquo;s 2026 Public Pay database.',
+      '<strong>Step 02 &mdash; Stalled Outage:</strong> City officials repeatedly cited vague &ldquo;server issues&rdquo; as payroll and municipal systems stayed offline for weeks without public explanation.',
+      '<strong>Step 03 &mdash; Persistent Follow-Up:</strong> Kept pressing officials and tracking the expanding timeline with mentor Josh Renaud instead of accepting the boilerplate outage excuse.',
+      '<strong>Step 04 &mdash; Exclusive Confirmation:</strong> Officials acknowledged to me for the first time that the monthlong blackout was a targeted cyberattack with &ldquo;malicious intent,&rdquo; breaking the story for St. Louis readers.'
+    ];
+    const scoopBtns = document.querySelectorAll('.scoop-step');
+    const scoopBox = document.getElementById('scoop-detail');
+    scoopBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        scoopBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        if (scoopBox) scoopBox.innerHTML = scoopDetails[Number(btn.dataset.step)] || '';
+      });
+    });
+
+    // 3. Tabbed 4-Chart Live Flourish Data Desk
+    const chartTabs = document.querySelectorAll('.chart-tab');
+    const flIframe = document.getElementById('flourish-iframe');
+    const flTitle = document.getElementById('flourish-title');
+    const flDesc = document.getElementById('flourish-desc');
+    const flLink = document.getElementById('flourish-story-link');
+    chartTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        chartTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        if (flIframe) flIframe.src = 'https://flo.uri.sh/visualisation/' + tab.dataset.chart + '/embed';
+        if (flTitle) flTitle.innerHTML = tab.dataset.title;
+        if (flDesc) flDesc.innerHTML = tab.dataset.desc;
+        if (flLink) {
+          flLink.href = tab.dataset.link;
+          flLink.innerHTML = tab.dataset.linkLabel;
+        }
+      });
+    });
+
+    // 4. Campus Safety Tracker Scroll Shield
     const shield = document.getElementById('tracker-shield');
     const frameWrap = document.getElementById('tracker-frame-wrap');
     if (shield && frameWrap) {
-      shield.addEventListener('click', () => {
-        shield.classList.add('hidden');
-      });
-      frameWrap.addEventListener('mouseleave', () => {
-        shield.classList.remove('hidden');
-      });
+      shield.addEventListener('click', () => shield.classList.add('hidden'));
+      frameWrap.addEventListener('mouseleave', () => shield.classList.remove('hidden'));
     }
+
+    // 5. Print Front-Page Carousel, Filters & Zoom Lightbox
+    const fpCarousel = document.getElementById('fp-carousel');
+    const fpPrev = document.getElementById('fp-prev');
+    const fpNext = document.getElementById('fp-next');
+    const fpFilterBtns = document.querySelectorAll('.fp-filter-btn');
+    const fpCards = Array.from(document.querySelectorAll('.fp-card'));
+
+    if (fpPrev && fpCarousel) {
+      fpPrev.addEventListener('click', () => fpCarousel.scrollBy({ left: -360, behavior: 'smooth' }));
+    }
+    if (fpNext && fpCarousel) {
+      fpNext.addEventListener('click', () => fpCarousel.scrollBy({ left: 360, behavior: 'smooth' }));
+    }
+
+    fpFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        fpFilterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.fpFilter;
+        fpCards.forEach(card => {
+          const cats = (card.dataset.fpCats || '').split(' ');
+          card.style.display = (f === 'all' || cats.includes(f)) ? 'flex' : 'none';
+        });
+        if (fpCarousel) fpCarousel.scrollTo({ left: 0, behavior: 'smooth' });
+      });
+    });
+
+    // Lightbox modal state
+    const lb = document.getElementById('fp-lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbDate = document.getElementById('lb-date');
+    const lbTitle = document.getElementById('lb-title');
+    const lbNote = document.getElementById('lb-note');
+    const lbStory = document.getElementById('lb-story');
+    const lbZoom = document.getElementById('lb-zoom');
+    const lbStage = document.getElementById('lb-stage');
+    let visibleCards = [];
+    let currentIndex = 0;
+    let zoomed = false;
+
+    function renderLightbox(idx) {
+      if (!visibleCards.length) return;
+      currentIndex = (idx + visibleCards.length) % visibleCards.length;
+      const card = visibleCards[currentIndex];
+      lbImg.src = card.dataset.img;
+      lbImg.alt = card.dataset.title;
+      lbDate.textContent = card.dataset.date;
+      lbTitle.innerHTML = card.dataset.title;
+      lbNote.textContent = card.dataset.note;
+      if (card.dataset.story) {
+        lbStory.href = card.dataset.story;
+        lbStory.style.display = 'inline-flex';
+      } else {
+        lbStory.style.display = 'none';
+      }
+      zoomed = false;
+      lbStage.classList.remove('zoomed');
+      lbZoom.textContent = 'Zoom In (+)';
+      lbStage.scrollTop = 0;
+    }
+
+    function openLightbox(card) {
+      visibleCards = fpCards.filter(c => c.style.display !== 'none');
+      const idx = visibleCards.indexOf(card);
+      renderLightbox(idx >= 0 ? idx : 0);
+      lb.classList.add('open');
+      lb.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lb.classList.remove('open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    fpCards.forEach(card => card.addEventListener('click', () => openLightbox(card)));
+    document.getElementById('lb-close').addEventListener('click', closeLightbox);
+    document.getElementById('lb-prev').addEventListener('click', () => renderLightbox(currentIndex - 1));
+    document.getElementById('lb-next').addEventListener('click', () => renderLightbox(currentIndex + 1));
+    lbZoom.addEventListener('click', () => {
+      zoomed = !zoomed;
+      lbStage.classList.toggle('zoomed', zoomed);
+      lbZoom.textContent = zoomed ? 'Fit Page (-)' : 'Zoom In (+)';
+    });
+    lbImg.addEventListener('click', () => lbZoom.click());
+    lbStage.addEventListener('click', e => {
+      if (e.target === lbStage) closeLightbox();
+    });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') renderLightbox(currentIndex - 1);
+      if (e.key === 'ArrowRight') renderLightbox(currentIndex + 1);
+    });
   </script>
 </body>
 </html>
