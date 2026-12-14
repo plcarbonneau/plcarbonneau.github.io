@@ -146,21 +146,30 @@ img {
   text-decoration: underline;
 }
 
-/* ── HERO WITH PORTRAIT ── */
+/* ── EDITORIAL BROADSHEET HERO ── */
 .hero {
-  padding: 48px 0 46px;
+  padding: 28px 0 44px;
 }
 
-.dateline {
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.08em;
-  color: var(--navy);
-  font-weight: 500;
-  margin-bottom: 22px;
+.masthead-bar {
   display: flex;
+  justify-content: space-between;
+  align-items: center;
   flex-wrap: wrap;
   gap: 8px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 34px;
+}
+
+.mb-center {
+  color: var(--navy);
+  font-weight: 600;
 }
 
 .sep {
@@ -169,39 +178,55 @@ img {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.55fr 0.78fr;
-  gap: 44px;
+  grid-template-columns: 1.7fr 0.72fr;
+  gap: 48px;
   align-items: center;
-  margin-bottom: 40px;
+  margin-bottom: 38px;
 }
 
 .hero-title {
   font-family: var(--serif);
-  font-size: clamp(2.15rem, 4.3vw, 3.35rem);
-  font-weight: 600;
-  line-height: 1.09;
+  font-size: clamp(2.1rem, 4.1vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.1;
   letter-spacing: -0.025em;
   color: var(--ink);
   margin-bottom: 18px;
 }
 
 .hero-deck {
-  font-size: 1.08rem;
-  line-height: 1.68;
+  font-size: 1.05rem;
+  line-height: 1.7;
   color: var(--body);
-  max-width: 660px;
+  max-width: 650px;
   margin-bottom: 26px;
 }
 
 .hero-deck strong {
   color: var(--ink);
+  font-weight: 600;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
   align-items: center;
+}
+
+.hero-text-link {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 2px;
+  margin-left: 4px;
+}
+
+.hero-text-link:hover {
+  color: var(--navy);
+  border-color: var(--navy);
 }
 
 .btn {
@@ -260,17 +285,16 @@ img {
   width: 100%;
 }
 
-.hero-portrait-card {
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  padding: 10px 10px 14px;
-  box-shadow: 8px 8px 0 #ebe6da;
+.hero-portrait {
+  display: flex;
+  flex-direction: column;
 }
 
 .portrait-frame {
   overflow: hidden;
-  aspect-ratio: 4 / 4.2;
+  aspect-ratio: 4 / 4.25;
   background: #e9e5db;
+  border: 1px solid var(--rule);
 }
 
 .portrait-frame img {
@@ -281,62 +305,60 @@ img {
 }
 
 .portrait-caption {
-  padding-top: 11px;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.portrait-caption strong {
-  font-family: var(--serif);
-  font-size: 1rem;
-  color: var(--ink);
-}
-
-.portrait-caption span {
+  padding-top: 9px;
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: 0.69rem;
+  line-height: 1.45;
   color: var(--muted);
 }
 
 .double-rule {
-  border-top: 2.5px solid var(--ink);
-  border-bottom: 1px solid var(--ink);
-  height: 6px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 0.75px solid var(--ink);
+  height: 5px;
 }
 
-/* ── EDITORIAL PULL-FIGURES ── */
-.figures-strip {
+/* ── NEWSROOM CREDENTIAL LEDGER ── */
+.ledger-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
-  padding-top: 24px;
+  padding-top: 22px;
 }
 
-.figure-item {
+.ledger-item {
   border-left: 1px solid var(--rule);
   padding-left: 18px;
 }
 
-.figure-item:first-child {
+.ledger-item:first-child {
   border-left: none;
   padding-left: 0;
 }
 
-.figure-num {
-  font-family: var(--serif);
-  font-size: 2rem;
-  font-weight: 700;
-  line-height: 1.05;
+.ledger-kicker {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
   color: var(--navy);
-  letter-spacing: -0.02em;
+  margin-bottom: 4px;
 }
 
-.figure-label {
-  font-size: 0.84rem;
-  line-height: 1.45;
+.ledger-val {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.ledger-sub {
+  font-size: 0.81rem;
   color: var(--muted);
-  margin-top: 5px;
+  margin-top: 3px;
+  line-height: 1.4;
 }
 
 /* ── SECTIONS ── */
@@ -2072,13 +2094,13 @@ img {
   .more-grid {
     grid-template-columns: 1fr;
   }
-  .hero-portrait-card {
-    max-width: 320px;
+  .hero-portrait {
+    max-width: 280px;
   }
-  .figures-strip {
+  .ledger-strip {
     grid-template-columns: repeat(2, 1fr);
   }
-  .figure-item:nth-child(3) {
+  .ledger-item:nth-child(3) {
     border-left: none;
     padding-left: 0;
   }
