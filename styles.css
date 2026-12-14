@@ -569,6 +569,15 @@ img {
   transition: transform 0.25s ease;
 }
 
+.thumb-chart-wrap {
+  background: #ffffff;
+  padding: 8px;
+}
+
+.card-thumb-link img.thumb-chart {
+  object-fit: contain;
+}
+
 .visual-lead-card:hover .card-thumb-link img,
 .visual-story-card:hover .card-thumb-link img {
   transform: scale(1.02);
