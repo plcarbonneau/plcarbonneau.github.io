@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -90,6 +90,7 @@
         <a href="#print-design">Print Design</a>
         <a href="#archive">Index</a>
         <a href="#resume">Credentials</a>
+        <a href="#about">About</a>
         <a href="#contact">Contact</a>
         <a href="assets/Parker_Carbonneau_Resume_2027.pdf" class="nav-cta" target="_blank" rel="noopener">Resume PDF &nearr;</a>
       </nav>
@@ -100,6 +101,7 @@
       <a href="#print-design">Print Design</a>
       <a href="#archive">Index</a>
       <a href="#resume">Credentials</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -127,7 +129,10 @@
             <div class="hero-actions">
               <a href="#investigations" class="btn btn-primary">Read Investigations &darr;</a>
               <a href="assets/Parker_Carbonneau_Resume_2027.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Resume PDF &nearr;</a>
-              <a href="mailto:plcarbonneau23@ole.augie.edu" class="hero-text-link">plcarbonneau23@ole.augie.edu</a>
+              <button type="button" class="copy-email-btn" data-copy-email="plcarbonneau23@ole.augie.edu">
+                <span class="ce-text">plcarbonneau23@ole.augie.edu</span>
+                <span class="ce-badge">Copy</span>
+              </button>
             </div>
           </div>
 
@@ -829,15 +834,65 @@
       </div>
     </section>
 
+    <!-- ABOUT ME -->
+    <section id="about" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">About Me</div>
+          <h2>Facts, not fluff &mdash; and a little bit off the clock.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              I&rsquo;m one of Augustana University&rsquo;s two inaugural data journalism majors and currently serve as Editor-in-Chief of <em>The Augustana Mirror</em> after spending Summer 2026 on the data desk at the <em>St. Louis Post-Dispatch</em>. I believe good journalism relies on facts, not fluff. One of my favorite moments in reporting is when the noise of a messy spreadsheet, financial audit, or public-records dump starts to fade and a clear human story emerges.
+            </p>
+            <p>
+              Leading a student newsroom has taught me that journalism is as much about people as it is about documents &mdash; guiding reporters through tight deadlines, keeping standards high, and making coverage accurate and timely. Outside the newsroom, I&rsquo;ve built community on campus as a Resident Advisor, a peer tutor at the Nancy Dickinson Writing Center (where resolving a roommate dispute and clarifying a messy draft require the same mix of active listening and empathy), and a singer in the Augustana Choir and Augustana Bach Collegium.
+            </p>
+            <p>
+              When I step away from deadlines, I&rsquo;m a committed tinkerer &mdash; working on custom Raspberry Pi projects, 3D printing, and retro gaming. And when it&rsquo;s time to unwind, I usually throw a Pink Floyd record on the turntable and put a Miami Heat game on TV. Whether you want to talk investigative reporting, share a news tip, or commiserate over the Heat&rsquo;s latest fourth-quarter collapse, I&rsquo;d love to connect.
+            </p>
+          </div>
+
+          <aside class="about-ledger">
+            <div class="panel-kicker">Beyond the Bylines</div>
+            <div class="about-fact">
+              <span class="af-label">Program</span>
+              <span class="af-val">One of Augustana&rsquo;s two inaugural Data Journalism majors</span>
+            </div>
+            <div class="about-fact">
+              <span class="af-label">Campus Life</span>
+              <span class="af-val">Resident Advisor &middot; Writing Center Tutor &middot; Augustana Choir &amp; Bach Collegium</span>
+            </div>
+            <div class="about-fact">
+              <span class="af-label">Maker Bench</span>
+              <span class="af-val">Raspberry Pi builds, 3D printing &amp; retro gaming</span>
+            </div>
+            <div class="about-fact">
+              <span class="af-label">Off the Clock</span>
+              <span class="af-val">Pink Floyd on vinyl &amp; Miami Heat basketball</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <!-- CONTACT -->
-    <section id="contact" class="section contact-section">
+    <section id="contact" class="section contact-section reveal">
       <div class="container contact-inner">
         <div class="contact-copy">
           <div class="kicker">Contact</div>
           <h2>Available for 2027 reporting roles, fellowships &amp; internships.</h2>
           <p>
-            Graduating May 2027 and open to relocating nationwide. Editors welcome to reach out directly for PDF tearsheets of paywalled <em>St. Louis Post-Dispatch</em> clips or references.
+            Graduating May 2027 and open to relocating nationwide. Reach out anytime to talk reporting, request references, or talk Miami Heat basketball.
           </p>
+          <div class="contact-actions">
+            <a href="mailto:plcarbonneau23@ole.augie.edu" class="btn btn-primary">Email Parker &nearr;</a>
+            <button type="button" class="btn btn-secondary" data-copy-email="plcarbonneau23@ole.augie.edu">
+              <span class="ce-text">Copy Email Address</span>
+            </button>
+          </div>
         </div>
         <div class="contact-links">
           <a href="mailto:plcarbonneau23@ole.augie.edu" class="contact-link-row">
@@ -906,6 +961,46 @@
       });
       navLinks.forEach(a => a.classList.toggle('nav-active', a.getAttribute('href') === currentId));
     }, { passive: true });
+
+    // 0b. One-click copy email buttons
+    document.querySelectorAll('[data-copy-email]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const email = btn.dataset.copyEmail;
+        try {
+          await navigator.clipboard.writeText(email);
+          const badge = btn.querySelector('.ce-badge');
+          const txt = btn.querySelector('.ce-text');
+          if (badge) {
+            const orig = badge.textContent;
+            badge.textContent = 'Copied \u2713';
+            btn.classList.add('copied');
+            setTimeout(() => { badge.textContent = orig; btn.classList.remove('copied'); }, 1800);
+          } else if (txt) {
+            const orig = txt.textContent;
+            txt.textContent = 'Copied to Clipboard \u2713';
+            btn.classList.add('copied');
+            setTimeout(() => { txt.textContent = orig; btn.classList.remove('copied'); }, 1800);
+          }
+        } catch {
+          window.location.href = 'mailto:' + email;
+        }
+      });
+    });
+
+    // 0c. Gentle editorial scroll reveal
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      const revealEls = document.querySelectorAll('.section');
+      revealEls.forEach(el => el.classList.add('reveal-init'));
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.06 });
+      revealEls.forEach(el => io.observe(el));
+    }
 
     // 1. Story Index category filter
     const buttons = document.querySelectorAll('.filter-btn');
