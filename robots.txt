@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /assets/clips/
 Sitemap: https://plcarbonneau.github.io/sitemap.xml

@@ -654,6 +654,23 @@ img {
   text-decoration: underline;
 }
 
+.pdf-clip-link {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--navy);
+  background: #e6eef6;
+  padding: 4px 9px;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.pdf-clip-link:hover {
+  background: var(--navy);
+  color: #ffffff;
+}
+
 /* ── POST-DISPATCH COMPANION STRIP ── */
 .pd-strip-row {
   display: grid;
@@ -669,7 +686,6 @@ img {
   flex-direction: column;
   padding: 4px 0 4px 18px;
   border-left: 2.5px solid var(--navy);
-  text-decoration: none;
   transition: border-color 0.15s ease;
 }
 
@@ -686,7 +702,11 @@ img {
   margin-bottom: 7px;
 }
 
-.pd-strip-card:hover h4 {
+.pd-strip-card h4 a {
+  text-decoration: none;
+}
+
+.pd-strip-card h4 a:hover {
   color: var(--navy);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -696,6 +716,15 @@ img {
   font-size: 0.9rem;
   line-height: 1.58;
   color: var(--muted);
+  margin-bottom: 12px;
+  flex: 1;
+}
+
+.pd-strip-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
 }
 
 /* ── 3-COLUMN VISUAL STORY ROW (OPEN EDITORIAL COLUMNS, NO HEAVY BOXES) ── */
