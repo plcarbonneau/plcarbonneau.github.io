@@ -1554,60 +1554,39 @@ img {
   border-radius: 2px;
 }
 
-/* ── ABOUT ME SECTION ── */
-.about-grid {
+/* ── ABOUT SECTION (CLEAN EDITORIAL TWO-COLUMN) ── */
+.about-layout {
   display: grid;
-  grid-template-columns: 1.45fr 0.85fr;
-  gap: 44px;
+  grid-template-columns: 280px 1fr;
+  gap: 48px;
   align-items: start;
+}
+
+.about-label-col h2 {
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+  font-size: clamp(1.75rem, 2.8vw, 2.2rem);
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.about-prose {
+  max-width: 680px;
 }
 
 .about-prose p {
   font-family: var(--serif);
   font-optical-sizing: auto;
-  font-size: 1.12rem;
-  line-height: 1.76;
+  font-size: 1.13rem;
+  line-height: 1.78;
   color: #20252b;
   margin-bottom: 18px;
 }
 
 .about-prose p:last-child {
   margin-bottom: 0;
-}
-
-.about-ledger {
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-top: 3px solid var(--ink);
-  padding: 24px 26px;
-}
-
-.about-fact {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--rule-soft);
-}
-
-.about-fact:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.af-label {
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--navy);
-}
-
-.af-val {
-  font-size: 0.89rem;
-  color: var(--body);
-  line-height: 1.48;
 }
 
 /* ── CONTACT & FOOTER ── */
@@ -2005,7 +1984,7 @@ img {
   .dark-two-col,
   .cred-grid,
   .toolkit-bar,
-  .about-grid,
+  .about-layout,
   .contact-inner,
   .more-grid {
     grid-template-columns: 1fr;
