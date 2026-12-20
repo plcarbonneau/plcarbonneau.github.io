@@ -992,27 +992,13 @@ img {
 }
 
 /* ── PRINT FRONT-PAGE READING DESK (FEATURED STAGE + 12-ISSUE CONTACT SHEET) ── */
-.newsstand-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-bottom: 28px;
-}
-
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-.fp-filter-bar {
-  margin-bottom: 0;
-}
-
-.filter-btn,
-.fp-filter-btn {
+.filter-btn {
   border: 1px solid var(--rule);
   background: rgba(255, 255, 255, 0.78);
   color: var(--body);
@@ -1025,14 +1011,12 @@ img {
   transition: all 0.15s ease;
 }
 
-.filter-btn:hover,
-.fp-filter-btn:hover {
+.filter-btn:hover {
   border-color: var(--navy);
   color: var(--navy);
 }
 
-.filter-btn.active,
-.fp-filter-btn.active {
+.filter-btn.active {
   background: var(--ink);
   border-color: var(--ink);
   color: #ffffff;

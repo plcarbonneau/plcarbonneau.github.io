@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=15" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -441,18 +441,9 @@
     <!-- INTERACTIVE PRINT FRONT-PAGE READING DESK -->
     <section id="print-design" class="section section-tinted">
       <div class="container">
-        <div class="section-head newsstand-head">
-          <div>
-            <div class="kicker">Print Design &middot; Adobe InDesign</div>
-            <h2><em>The Augustana Mirror</em> Front Pages</h2>
-          </div>
-          <div class="filter-bar fp-filter-bar" role="tablist" aria-label="Filter print front pages">
-            <button type="button" class="fp-filter-btn active" data-fp-filter="all">All <span class="f-count">12</span></button>
-            <button type="button" class="fp-filter-btn" data-fp-filter="2026">2026 <span class="f-count">6</span></button>
-            <button type="button" class="fp-filter-btn" data-fp-filter="2025">2025 <span class="f-count">6</span></button>
-            <button type="button" class="fp-filter-btn" data-fp-filter="data-fp">Data Graphics <span class="f-count">3</span></button>
-            <button type="button" class="fp-filter-btn" data-fp-filter="satire">Satire <span class="f-count">2</span></button>
-          </div>
+        <div class="section-head">
+          <div class="kicker">Print Design &middot; Adobe InDesign</div>
+          <h2><em>The Augustana Mirror</em> Front Pages</h2>
         </div>
 
         <div class="newsstand-desk">
@@ -1019,10 +1010,9 @@
       frameWrap.addEventListener('mouseleave', () => shield.classList.remove('hidden'));
     }
 
-    // 5. Interactive Print Front-Page Reading Desk, Filters & Zoom Lightbox
+    // 5. Interactive Print Front-Page Reading Desk & Zoom Lightbox
     const fpPrev = document.getElementById('fp-prev');
     const fpNext = document.getElementById('fp-next');
-    const fpFilterBtns = document.querySelectorAll('.fp-filter-btn');
     const fpCards = Array.from(document.querySelectorAll('.fp-thumb'));
 
     const featImg = document.getElementById('fp-featured-img');
@@ -1095,24 +1085,6 @@
         selectDeskIssue(vis[(i + 1) % vis.length]);
       });
     }
-
-    fpFilterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        fpFilterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const f = btn.dataset.fpFilter;
-        fpCards.forEach(card => {
-          const cats = (card.dataset.fpCats || '').split(' ');
-          card.style.display = (f === 'all' || cats.includes(f)) ? 'flex' : 'none';
-        });
-        const vis = getVisibleThumbs();
-        if (vis.length && !vis.includes(activeDeskCard)) {
-          selectDeskIssue(vis[0]);
-        } else {
-          selectDeskIssue(activeDeskCard);
-        }
-      });
-    });
 
     const lb = document.getElementById('fp-lightbox');
     const lbImg = document.getElementById('lb-img');
