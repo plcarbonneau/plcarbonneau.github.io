@@ -609,66 +609,36 @@ img {
   margin-bottom: 15px;
 }
 
-.card-extra-note {
-  font-size: 0.85rem !important;
-  color: var(--muted) !important;
-  padding: 10px 12px;
+.card-reporting-note {
+  padding: 11px 14px;
   background: var(--bg);
   border-left: 2.5px solid var(--navy);
-  margin-bottom: 18px !important;
+  margin-bottom: 18px;
 }
 
-.scoop-steps {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 6px;
-  margin-bottom: 10px;
+.card-reporting-note.card-reporting-crimson {
+  border-left-color: var(--crimson);
 }
 
-.scoop-step {
-  background: var(--bg);
-  border: 1px solid var(--rule);
-  padding: 7px 8px;
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--ink);
-  line-height: 1.28;
-  text-align: left;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.scoop-step:hover {
-  border-color: var(--navy);
-}
-
-.scoop-step.active {
-  background: var(--navy);
-  border-color: var(--navy);
-  color: #ffffff;
-}
-
-.scoop-step span {
-  display: block;
+.crn-label {
   font-family: var(--mono);
-  font-size: 0.64rem;
+  font-size: 0.67rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.card-reporting-crimson .crn-label {
   color: var(--crimson);
-  margin-bottom: 2px;
 }
 
-.scoop-step.active span {
-  color: #9ec5eb;
-}
-
-.scoop-detail {
-  background: var(--bg);
-  border-left: 2.5px solid var(--crimson);
-  padding: 9px 12px;
-  font-size: 0.83rem;
-  line-height: 1.5;
-  color: var(--body);
-  margin-bottom: 16px;
+.card-reporting-note p {
+  font-size: 0.84rem !important;
+  line-height: 1.56 !important;
+  color: var(--body) !important;
+  margin-bottom: 0 !important;
 }
 
 .card-footer-row {
@@ -1788,16 +1758,14 @@ img {
 }
 
 .methodology-box p {
-  font-size: 0.91rem;
-  line-height: 1.62;
+  font-size: 0.92rem;
+  line-height: 1.64;
   color: var(--body);
   margin-bottom: 8px;
 }
 
-.method-tools {
-  font-family: var(--mono);
-  font-size: 0.73rem;
-  color: var(--muted);
+.methodology-box p:last-child {
+  margin-bottom: 0;
 }
 
 .article-hero-figure {
